@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
     <channel>
-        <title>Today's Meetings - November 29, 2026</title>
+        <title>Today's Meetings - November 30, 2026</title>
         <link></link>
         
         <item>
-            <title>No Meetings Today</title>
-            <description>There are no meetings or events scheduled for today.</description>
-            <pubDate>Sun, 29 Nov 2026 00:00:00 -0500</pubDate>
+            <title>PSO Day 1</title>
+            <description>08:00 AM - 08:30 AM - Board Room 252</description>
+            <pubDate>Mon, 30 Nov 2026 08:00:00 -0500</pubDate>
         </item>
 
     </channel>
