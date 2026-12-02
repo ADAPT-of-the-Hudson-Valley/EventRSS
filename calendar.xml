@@ -1,13 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
     <channel>
-        <title>Today's Meetings - December 01, 2026</title>
+        <title>Today's Meetings - December 02, 2026</title>
         <link></link>
         
         <item>
-            <title>PSO Day 7</title>
-            <description>08:30 AM - 06:00 PM - Board Room 252</description>
-            <pubDate>Tue, 01 Dec 2026 08:30:00 -0500</pubDate>
+            <title>SCIP Recert</title>
+            <description>10:00 AM - 04:00 PM - Board Room 252</description>
+            <pubDate>Wed, 02 Dec 2026 10:00:00 -0500</pubDate>
+        </item>
+
+        <item>
+            <title>Brenden Gonzalez Brenden's Cluster Meeting</title>
+            <description>11:00 AM - 12:00 PM - Training Room A</description>
+            <pubDate>Wed, 02 Dec 2026 11:00:00 -0500</pubDate>
+        </item>
+
+        <item>
+            <title>PSO CPR Hands on</title>
+            <description>12:00 PM - 05:30 PM - Training Corridor</description>
+            <pubDate>Wed, 02 Dec 2026 12:00:00 -0500</pubDate>
         </item>
 
     </channel>
