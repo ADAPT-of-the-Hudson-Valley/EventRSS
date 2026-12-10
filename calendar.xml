@@ -1,13 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
     <channel>
-        <title>Today's Meetings - December 09, 2026</title>
+        <title>Today's Meetings - December 10, 2026</title>
         <link></link>
         
         <item>
-            <title>PSO Day 8</title>
+            <title>CPR/FA</title>
             <description>09:00 AM - 05:00 PM - Board Room 252</description>
-            <pubDate>Wed, 09 Dec 2026 09:00:00 -0500</pubDate>
+            <pubDate>Thu, 10 Dec 2026 09:00:00 -0500</pubDate>
+        </item>
+
+        <item>
+            <title>CPR Recert Hands on</title>
+            <description>12:00 PM - 05:30 PM - Training Corridor</description>
+            <pubDate>Thu, 10 Dec 2026 12:00:00 -0500</pubDate>
         </item>
 
     </channel>
