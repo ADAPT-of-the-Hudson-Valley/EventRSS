@@ -1,13 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
     <channel>
-        <title>Today's Meetings - December 10, 2026</title>
+        <title>Today's Meetings - December 11, 2026</title>
         <link></link>
         
         <item>
-            <title>CPR Recert Hands on</title>
-            <description>12:00 PM - 05:30 PM - Training Corridor</description>
-            <pubDate>Thu, 10 Dec 2026 12:00:00 -0500</pubDate>
+            <title>PSO Day 5</title>
+            <description>10:30 AM - 05:00 PM - Board Room 252</description>
+            <pubDate>Fri, 11 Dec 2026 10:30:00 -0500</pubDate>
+        </item>
+
+        <item>
+            <title>Sensitivity and Communication</title>
+            <description>01:00 PM - 02:00 PM - Board Room 252</description>
+            <pubDate>Fri, 11 Dec 2026 13:00:00 -0500</pubDate>
+        </item>
+
+        <item>
+            <title>Daisia Griffin ComHab Staff Meeting [In-person]</title>
+            <description>03:00 PM - 04:00 PM - Training Room A</description>
+            <pubDate>Fri, 11 Dec 2026 15:00:00 -0500</pubDate>
         </item>
 
     </channel>
