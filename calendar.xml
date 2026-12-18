@@ -1,13 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
     <channel>
-        <title>Today's Meetings - December 17, 2026</title>
+        <title>Today's Meetings - December 18, 2026</title>
         <link></link>
         
         <item>
-            <title>Program &amp; Compliance Workshop</title>
-            <description>09:00 AM - 02:00 PM - Board Room 252</description>
-            <pubDate>Thu, 17 Dec 2026 09:00:00 -0500</pubDate>
+            <title>PSO Day 5</title>
+            <description>10:30 AM - 05:00 PM - Board Room 252</description>
+            <pubDate>Fri, 18 Dec 2026 10:30:00 -0500</pubDate>
+        </item>
+
+        <item>
+            <title>Sensitivity and Communication</title>
+            <description>01:00 PM - 02:00 PM - Board Room 252</description>
+            <pubDate>Fri, 18 Dec 2026 13:00:00 -0500</pubDate>
         </item>
 
     </channel>
